@@ -1,0 +1,19 @@
+{
+  "name": "cloudtask-api",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@azure/app-configuration": "^1.8.0",
+    "@azure/identity": "^4.4.0",
+    "@azure/storage-blob": "^12.24.0",
+    "@azure/storage-queue": "^12.24.0",
+    "applicationinsights": "^2.9.5",
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "mssql": "^11.0.1",
+    "multer": "^1.4.5-lts.1"
+  }
+}
